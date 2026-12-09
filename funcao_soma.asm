@@ -9,8 +9,12 @@ addi a1, x0, 12
 
 jal ra,soma
 
+addi a7, x0, 1
+ecall
+    
 fim:
-    jal x0, fim    # Salta para o próprio rótulo fim (laço infinito para encerrar o programa)
+    addi a7, x0, 10
+    ecall
 soma:
 
 addi sp,sp, -8 #criacao da pilha

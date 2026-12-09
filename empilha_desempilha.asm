@@ -41,7 +41,8 @@ exibir:
     jal ra, imprime_vetor   # 🚀 Imprime vetor B
 
 fim:
-    jal x0, fim             # 🛑 Encerra o programa
+    addi a7, x0, 10
+    ecall
 
 # --- Função reutilizável ---
 imprime_vetor:

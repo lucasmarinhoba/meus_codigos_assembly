@@ -6,6 +6,8 @@ main:
 	jal ra,soma
 	
 fim:
+    addi a7, x0, 1
+    ecall
     addi a7, x0, 10     # serviço 10 = Exit (encerrar programa)
     ecall               # executa a parada
 
@@ -25,7 +27,6 @@ soma:
 	
 caso_base:
 	
-	# addi a0, a0, x0
 	jal x0, retorno
 	
 retorno:
